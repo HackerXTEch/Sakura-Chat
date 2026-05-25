@@ -1,0 +1,10 @@
+{
+  "name": "sakura",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"d:/Projects/sakura/.venv/Scripts/python.exe backend/manage.py runserver\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
